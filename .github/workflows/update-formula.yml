@@ -91,10 +91,10 @@ jobs:
             fi
           elif [ "$TOOL" = "press" ]; then
             # press's first release, sent by the Python press, as stitch's
-            # are: an archive for each chip from its private repo, so only the
-            # version and the two sha256s change, each the first after its
-            # url. From its next release press sends write-formula.yml the
-            # whole formula, and this branch goes.
+            # are: an archive for each chip, downloaded from the public repo
+            # with no token, so only the version and the two sha256s change,
+            # each the first after its url. From its next release press sends
+            # write-formula.yml the whole formula, and this branch goes.
             FORMULA_FILE="Formula/press.rb"
             SHA256_ARM64="$PAYLOAD_SHA256_ARM64"
             SHA256_AMD64="$PAYLOAD_SHA256_AMD64"

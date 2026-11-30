@@ -1,6 +1,6 @@
 cask "sitrep" do
-  version "0.13.2"
-  sha256 "6e6dbcf9b8bfa13e55a2cf68536d814c0781ed9f3aa8dd4e4ba1d26d40288ec9"
+  version "0.13.3"
+  sha256 "8dd1159c386816f9daa721811d8817f13a48e2ec8617da23b6479286485ad2c7"
 
   # The zip press upload uploads, named by [package] name in sitrep's
   # .press.toml.

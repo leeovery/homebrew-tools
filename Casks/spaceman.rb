@@ -1,8 +1,8 @@
 cask "spaceman" do
-  version "2.1.0"
-  sha256 "4928fbf2f93cc2cc719649813c5dd30d6402931765971fb53e0c775e22264fcf"
+  version "2.1.1"
+  sha256 "75a2086bb1eaa9bdb974c6c2605f7db74867646648d34c0e3e212180487f5b7d"
 
-  # The zip press upload uploads, named by [package] name in spaceman's
+  # The zip press uploads, named by [package] name in spaceman's
   # .press.toml.
   url "https://github.com/leeovery/spaceman/releases/download/v#{version}/Spaceman-#{version}.zip"
   name "Spaceman"

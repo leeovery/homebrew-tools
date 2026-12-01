@@ -1,18 +1,18 @@
 class Mint < Formula
   desc "AI-minted releases and commits"
   homepage "https://github.com/leeovery/mint"
-  version "0.2.9"
+  version "0.2.10"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/leeovery/mint/releases/download/v#{version}/mint_#{version}_darwin_arm64.tar.gz"
-    sha256 "b5e32df73aaf226d357d159a8b5547dda3c6ee32c42ffa03d0c5fc534d9b0796"
+    sha256 "82fb1fb0933ee823766ce5764237bb68f9974f62513b570ede639994fba0cf21"
   end
   on_intel do
     url "https://github.com/leeovery/mint/releases/download/v#{version}/mint_#{version}_darwin_amd64.tar.gz"
-    sha256 "8f9e99856c6d637a4906bc8add9ad6db417534176cf6eb011d9d5e34a6bd1de3"
+    sha256 "3ff751ac8a84a9bb0e54391c235713790d70329d02897ee2cc33b91591bb91e1"
   end
 
   def install

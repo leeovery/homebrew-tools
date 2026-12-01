@@ -10,7 +10,8 @@ on:
     types: [update-formula]
 
 # One update at a time, so two dispatches close together can't race each
-# other's git push; a queued one waits rather than being cancelled.
+# other's git push. GitHub keeps one pending run a group: a newer dispatch
+# replaces the one already waiting, which is cancelled.
 concurrency:
   group: update-formula
   cancel-in-progress: false

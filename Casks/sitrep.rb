@@ -1,9 +1,8 @@
 cask "sitrep" do
-  version "0.13.3"
-  sha256 "8dd1159c386816f9daa721811d8817f13a48e2ec8617da23b6479286485ad2c7"
+  version "0.13.4"
+  sha256 "ccafc87b7ca2833d304c77965d8202fc13b22c866a923a1de8f538621c21ac69"
 
-  # The zip press upload uploads, named by [package] name in sitrep's
-  # .press.toml.
+  # The zip press uploads, named by [package] name in sitrep's .press.toml.
   url "https://github.com/leeovery/sitrep/releases/download/v#{version}/SitRep-#{version}.zip"
   name "SitRep"
   desc "Board for Claude Code sessions in the menu bar"
@@ -38,9 +37,8 @@ cask "sitrep" do
 
   # Never ~/.local/state/sitrep: that is the board itself, not the app's. Nor
   # ~/Library/Logs/press, where press logs every project's releases on a Mac
-  # that releases, sitrep's among them: its logs keep what resending the cask
-  # needs. ~/Library/Logs/SitRep, where sitrep's release scripts logged before
-  # press, nothing writes now.
+  # that releases, sitrep's among them. ~/Library/Logs/SitRep, where sitrep's
+  # release scripts logged before press, nothing writes now.
   zap trash: [
     "~/Library/Application Support/sitrep",
     "~/Library/Caches/com.leeovery.sitrep",

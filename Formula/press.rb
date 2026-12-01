@@ -1,18 +1,18 @@
 class Press < Formula
   desc "Builds, signs, notarises and ships a project's release on a Mac"
   homepage "https://github.com/leeovery/press"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/leeovery/press/releases/download/v#{version}/press_#{version}_darwin_arm64.tar.gz"
-    sha256 "52ca0cffdc9d54d0387c6db8328f696f40387859b7c8a94f715c8a04433ba041"
+    sha256 "28a76e338ffba4eaaa799024932ebdb1f64dff08ddbad51f38accfa2852bb1d2"
   end
   on_intel do
     url "https://github.com/leeovery/press/releases/download/v#{version}/press_#{version}_darwin_amd64.tar.gz"
-    sha256 "fecffca1aeb34ca010deaa17d301a40e30bd2787bc4e4619c56ea4b5b114b6e8"
+    sha256 "09652e39b8aeaf5cade995e471f1dffe49cf4d263d06cab749223a7371e3cd00"
   end
 
   def install

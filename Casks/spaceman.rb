@@ -1,6 +1,6 @@
 cask "spaceman" do
-  version "2.1.1"
-  sha256 "75a2086bb1eaa9bdb974c6c2605f7db74867646648d34c0e3e212180487f5b7d"
+  version "2.2.0"
+  sha256 "7c11e28b7c18220f06e38392c2b7e1ea2045d7bd0f1ba97e1f95fd61a3a840cd"
 
   # The zip press uploads, named by [package] name in spaceman's
   # .press.toml.

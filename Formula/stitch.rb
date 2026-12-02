@@ -59,7 +59,7 @@ end
 class Stitch < Formula
   desc "Shipping tool for you and your agents"
   homepage "https://github.com/leeovery/stitch"
-  version "0.1.3"
+  version "0.1.4"
   version_scheme 1
   license "MIT"
 
@@ -68,12 +68,12 @@ class Stitch < Formula
   on_arm do
     url "https://github.com/leeovery/stitch/releases/download/v#{version}/stitch_#{version}_darwin_arm64.tar.gz",
         using: GitHubPrivateReleaseDownloadStrategy
-    sha256 "b8083260ded47e8498be94fba35470dbb2de2483f3eb233bafffed988417e13d"
+    sha256 "4d5e5a2a7bb5404a11df1d1e6fe64cf0cb6226e2ffb1357b43bfa9eaa91b97f6"
   end
   on_intel do
     url "https://github.com/leeovery/stitch/releases/download/v#{version}/stitch_#{version}_darwin_amd64.tar.gz",
         using: GitHubPrivateReleaseDownloadStrategy
-    sha256 "2cdb9cbcff9e7f3221e436e46183f77dd44acc45bb66872938e46ede846f441c"
+    sha256 "8fb0aba6655f63c9eb5fbbdd6ba55264614de3bcfe0b2e929ff2f8d761bfd8d2"
   end
 
   def install

@@ -1,18 +1,18 @@
 class Terrace < Formula
   desc "Shared, gated infrastructure runs for you and your AI agent"
   homepage "https://github.com/leeovery/terrace"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/leeovery/terrace/releases/download/v#{version}/terrace_#{version}_darwin_arm64.tar.gz"
-    sha256 "6a4774c85e44a720db817df7bf2e5f1a5277df212af1da41e8e55cc5f9535ffa"
+    sha256 "836dfbab3734c22c10864aaa63ad70fa38628ec9304afd309da45606450d743e"
   end
   on_intel do
     url "https://github.com/leeovery/terrace/releases/download/v#{version}/terrace_#{version}_darwin_amd64.tar.gz"
-    sha256 "93be658bd3323a85858ed221b8f2f586bdcd8be5c015acb0e8bc2325c9ae366e"
+    sha256 "228d0b784e23cd7fcfa19a066ace68664ad052044b983419a490e6110d2f11c6"
   end
 
   def install

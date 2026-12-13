@@ -1,18 +1,18 @@
 class Tick < Formula
   desc "Priority-based task scheduling CLI"
   homepage "https://github.com/leeovery/tick"
-  version "0.3.2"
+  version "0.4.0"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/leeovery/tick/releases/download/v#{version}/tick_#{version}_darwin_arm64.tar.gz"
-    sha256 "71638d32c07a24c6720a5b24cabb0bbfd8081cf2a951f53ee3638ba43b99d09e"
+    sha256 "803fa6dc7106be1cc34627d2af7007950be275b75f7e603aa7ce0977e087a8d4"
   end
   on_intel do
     url "https://github.com/leeovery/tick/releases/download/v#{version}/tick_#{version}_darwin_amd64.tar.gz"
-    sha256 "1f5c2f467c42dc96ac19c8096e4dfb632e930aa756fae1940d92bd5048b3a869"
+    sha256 "a9f2f65d6817770d09e29d594056703ba4a74e861276d0f1b32a3999a8eedc2f"
   end
 
   def install

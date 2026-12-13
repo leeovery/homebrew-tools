@@ -2,17 +2,17 @@ class Ledger < Formula
   desc "Keep a project's design record: decisions, questions, findings and experiments"
   homepage "https://github.com/leeovery/ledger"
   license "MIT"
-  version "0.2.0"
+  version "0.2.1"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/leeovery/ledger/releases/download/v#{version}/ledger_#{version}_darwin_arm64.tar.gz"
-    sha256 "f39643ff4100091f3f13b46fc7d0f6095c4667947ea5987888749cee9bb0d336"
+    sha256 "6c92949b6dd9ceddbe67cb150433fde1c73376a5df3996466c4969e0b68eeef6"
   end
   on_intel do
     url "https://github.com/leeovery/ledger/releases/download/v#{version}/ledger_#{version}_darwin_amd64.tar.gz"
-    sha256 "7a3e6279603c5d6ab9ba571b8ae6eb7f81a27ec7b3c00be145ea784e68112054"
+    sha256 "f43ae2e436006690f7af21c472f5e365e5c5860fb08fbecfed1d1346093ea3e0"
   end
 
   def install

@@ -1,7 +1,7 @@
 class Portal < Formula
   desc "Interactive session picker for zmx"
   homepage "https://github.com/leeovery/portal"
-  version "1.1.3"
+  version "1.1.4"
   license "MIT"
 
   depends_on :macos
@@ -9,11 +9,11 @@ class Portal < Formula
 
   on_arm do
     url "https://github.com/leeovery/portal/releases/download/v#{version}/portal_#{version}_darwin_arm64.tar.gz"
-    sha256 "4bc0b1034cf50ee2e67cf16c2ad4fa5385bec62ebc4187f3d5e0e5055355252c"
+    sha256 "47e1aef59fe12ee28d607cb7ad77b8b7323ecc052ae6b94cd2382c61311c191d"
   end
   on_intel do
     url "https://github.com/leeovery/portal/releases/download/v#{version}/portal_#{version}_darwin_amd64.tar.gz"
-    sha256 "7001c363e6fe5d5ce0b4769f89877f755d5f472518fcc99b34bad0415f04ddf0"
+    sha256 "573e1fa010c39146d4adf7709c2843470a3c86a91db56e184384d335f1284c1f"
   end
 
   def install

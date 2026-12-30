@@ -1,18 +1,18 @@
 class Switchboard < Formula
   desc "Spread Claude Code sessions across several Claude subscriptions"
   homepage "https://github.com/leeovery/switchboard"
-  version "1.8.0"
+  version "1.9.0"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
     url "https://github.com/leeovery/switchboard/releases/download/v#{version}/switchboard_#{version}_darwin_arm64.tar.gz"
-    sha256 "d139f8303b6b1f2240c2a8ead462c0a6bc8cdb7ba1d9a3f6578e34c52534133c"
+    sha256 "cf0c23ca39e25dc28fb5451ee29c5c2260d353e95926a1b522e27996adeac36f"
   end
   on_intel do
     url "https://github.com/leeovery/switchboard/releases/download/v#{version}/switchboard_#{version}_darwin_amd64.tar.gz"
-    sha256 "ca3d900247a16261d973f3a27e9c99b0f025e67604c2aa0540c9d5b39d5b3e14"
+    sha256 "ca6deb22dc269349e47da814290c5b680054c48dd56edd8850fcedaab47a3969"
   end
 
   def install

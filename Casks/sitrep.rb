@@ -1,6 +1,6 @@
 cask "sitrep" do
-  version "0.14.6"
-  sha256 "e9a0c215c58138c7bc7e3f1260cf3a214ec2618d253751aaec94cb8f76706267"
+  version "0.15.0"
+  sha256 "fb4cb6a5750a88b124364b8a16412aac7d40dc2a5c5f390b9806d1cbd4a98a8d"
 
   # The zip press uploads, named by [package] name in sitrep's .press.toml.
   url "https://github.com/leeovery/sitrep/releases/download/v#{version}/SitRep-#{version}.zip"

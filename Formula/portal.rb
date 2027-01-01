@@ -1,7 +1,7 @@
 class Portal < Formula
   desc "Agent-aware session manager for your terminal"
   homepage "https://github.com/leeovery/portal"
-  version "2.10.0"
+  version "2.11.0"
   license "MIT"
 
   depends_on :macos
@@ -9,11 +9,11 @@ class Portal < Formula
 
   on_arm do
     url "https://github.com/leeovery/portal/releases/download/v#{version}/portal_#{version}_darwin_arm64.tar.gz"
-    sha256 "18750e71a4a05970b7d501e23e6ef0e2d52194109ee246894242649dc0ad6f2c"
+    sha256 "b02da2445263a3eecb9cb1e3b818a0849881176743f786f2e9580659af2995dc"
   end
   on_intel do
     url "https://github.com/leeovery/portal/releases/download/v#{version}/portal_#{version}_darwin_amd64.tar.gz"
-    sha256 "3daea09b6ed57be2b31c349435a6e962bc3eabeca198f73cc329aa4c9c38fd31"
+    sha256 "02bf61e94137abb4493abd39bdb789137063e42c24afc9f4752aca01078a389d"
   end
 
   def install
